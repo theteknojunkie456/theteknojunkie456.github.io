@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>theteknojunkie456</title>
+<meta name="description" content="Apps by theteknojunkie456.">
+<meta name="theme-color" content="#0d0d0f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Manrope:wght@400..800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d0d0f; --bg2:#141419; --b1:rgba(255,255,255,.08); --b2:rgba(255,255,255,.16);
+    --t1:#f2f2f5; --t2:#a9a9b6; --t3:#6d6d7b; --a:#e03d55; --a2:#ff6b84;
+    /* Same pairing as the app — characterful display face, neutral body face. */
+    --fd:'Bricolage Grotesque','Manrope',-apple-system,sans-serif;
+    --fb:'Manrope',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+    background:var(--bg);color:var(--t1);line-height:1.6;-webkit-font-smoothing:antialiased;
+    font-family:var(--fb);
+    background-image:radial-gradient(800px 500px at 75% -10%,rgba(224,61,85,.14),transparent 60%);}
+  .wrap{max-width:460px;padding:40px 22px 64px;width:100%;}
+  h1{font-family:var(--fd);font-weight:800;letter-spacing:-.03em;font-size:clamp(28px,7vw,40px);margin:0 0 8px;}
+  p{color:var(--t2);margin:0 0 26px;}
+  a.card{display:block;text-decoration:none;background:linear-gradient(180deg,var(--bg2),var(--bg));
+    border:1px solid var(--b1);border-radius:18px;padding:20px;margin-bottom:14px;transition:border-color .15s;}
+  a.card:hover{border-color:var(--b2);}
+  .name{font-family:var(--fd);font-weight:800;font-size:19px;color:var(--t1);}
+  .desc{color:var(--t2);font-size:13.5px;margin-top:4px;}
+  .go{color:var(--a2);font-size:13px;font-weight:700;margin-top:12px;display:inline-block;}
+  .foot{color:var(--t3);font-size:12.5px;margin-top:30px;}
+  .foot a{color:var(--t2);}
+  @media (prefers-color-scheme: light){
+    :root{--bg:#faf9f7;--bg2:#fff;--b1:rgba(0,0,0,.10);--b2:rgba(0,0,0,.18);--t1:#15151a;--t2:#4a4a55;--t3:#77778a;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>theteknojunkie456</h1>
+  <p>Things I build.</p>
+
+  <a class="card" href="/anime-list/">
+    <div class="name">WatchList</div>
+    <div class="desc">Track anime, manga and shows — episode progress, airing schedule, and one tap to watch on the site you choose.</div>
+    <span class="go">Open WatchList →</span>
+  </a>
+
+  <a class="card" href="/anime-list/android.html">
+    <div class="name">WatchList for Android</div>
+    <div class="desc">Install from Chrome in two taps, or download the app file.</div>
+    <span class="go">Get it on Android →</span>
+  </a>
+
+  <div class="foot">Source on <a href="https://github.com/theteknojunkie456">GitHub</a>.</div>
+</div>
+</body>
+</html>
